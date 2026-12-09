@@ -6,4 +6,4 @@ Served at `/343/`. Uses only the December push assets in `../GOH-3-for-3-Decembe
 
 Campaign copy and destination are taken from the supplied package. Dates refer to the December 9–10, 2026 push ahead of December 11. Review time-sensitive wording before sending.
 
-Finished campaign assets carry “Paid for by the National Hemp Association”. The three downloadable branding templates are SVGs containing the original unmodified logos/masthead plus attribution. Raw PNG logos and decorative social icons remain source components; the email carries its attribution in readable HTML.
+Paid-for attribution is embedded in campaign graphics, carousel PDF, Reel, email, and copy. Original logo and masthead images remain clean brand marks.

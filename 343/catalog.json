@@ -93,22 +93,22 @@
   {
     "title": "NHA × GOH email masthead",
     "type": "Logo",
-    "path": "assets/joint-masthead-attributed.svg",
+    "path": "../GOH-3-for-3-December-Push/Email/joint-masthead.png",
     "alt": "NHA × The Goodness of Hemp joint email masthead",
-    "details": "SVG · Original branding with paid-for attribution"
+    "details": "PNG · Joint campaign branding"
   },
   {
     "title": "The Goodness of Hemp logo",
     "type": "Logo",
-    "path": "assets/goh-logo-attributed.svg",
+    "path": "assets/goh-logo-black.png",
     "alt": "The Goodness of Hemp",
-    "details": "SVG · Original branding with paid-for attribution"
+    "details": "PNG · Black logo"
   },
   {
     "title": "National Hemp Association logo",
     "type": "Logo",
-    "path": "assets/nha-logo-attributed.svg",
+    "path": "assets/nha-logo-black.png",
     "alt": "National Hemp Association",
-    "details": "SVG · Original branding with paid-for attribution"
+    "details": "PNG · Black logo"
   }
 ]
