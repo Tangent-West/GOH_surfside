@@ -1,0 +1,6 @@
+# Keep full-resolution library sources in Git, outside the Pages artifact.
+# Gallery links resolve these downloads through raw.githubusercontent.com.
+exclude:
+  - GOH_Content_Bank/Originals
+  - GOH_Content_Bank/imports
+  - GOH_Content_Bank/tools
