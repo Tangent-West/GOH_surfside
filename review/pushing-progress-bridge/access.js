@@ -1,5 +1,7 @@
 'use strict';
 
+const originalPage = document.querySelector('.access a');
+if (['#home','#home-draft','#/'].includes(location.hash)) originalPage.href = '../../website/#/';
 const form = document.querySelector('.access form');
 const code = form.querySelector('input');
 const show = form.querySelector('.show');
@@ -44,8 +46,7 @@ async function renderReview(buffer) {
   script.onload = async () => {
     await document.fonts.ready;
     const section = document.getElementById(location.hash.slice(1));
-    if (section) section.scrollIntoView();
-    else document.getElementById('campaign')?.focus({preventScroll:true});
+    if (section && !section.closest('[hidden]')) section.scrollIntoView();
   };
   document.head.appendChild(script);
 }
@@ -65,7 +66,7 @@ form.addEventListener('submit', async event => {
   statusLine.textContent = 'Opening the preview…';
   try {
     if (!download) {
-      const response = await fetch('review.bin', {cache:'no-store',credentials:'omit'});
+      const response = await fetch('review.bin?v=home1', {cache:'no-store',credentials:'omit'});
       if (!response.ok) throw new Error('Download failed');
       download = new Uint8Array(await response.arrayBuffer());
     }
