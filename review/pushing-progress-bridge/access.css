@@ -1,0 +1,21 @@
+body{margin:0;color:#242222;background:#f8f7f2;font:1rem/1.5 Arial,sans-serif}
+.access *{box-sizing:border-box}
+.access header{display:flex;align-items:center;justify-content:space-between;padding:1.25rem 5%;background:white;border-bottom:1px solid #dad7d2}
+.access header img{display:block;width:clamp(7rem,12vw,9rem);height:auto}
+.access strong{font-size:.8rem;text-transform:uppercase;letter-spacing:.11em}
+.access .box{margin:clamp(2.25rem,10vh,7rem) auto;padding:clamp(1.4rem,5vw,3.4rem);width:min(32rem,92vw);background:#242222;color:white}
+.access .marker{height:5px;width:3rem;background:#d2ef7b}
+.access h1{letter-spacing:-.045em;font-size:clamp(2rem,6vw,2.75rem);line-height:1.1;margin:1.25rem 0 .8rem}
+.access p{color:#e5e1da;margin:0 0 1.7rem}
+.access label,.access button{font-weight:bold}
+.access .field{display:flex;margin:.45rem 0 .9rem;background:white;color:#242222}
+.access input,.access button{border:0;font-size:1rem;padding:.9rem .8rem}
+.access input{width:100%;min-width:0}
+.access button{cursor:pointer;background:white;color:#242222}
+.access .enter{width:100%;background:#d2ef7b}
+.access .enter:hover{background:#e4faa8}
+.access .show{text-decoration:underline;text-underline-offset:3px}
+.access button:disabled{opacity:.65;cursor:progress}
+.access :focus-visible{outline:3px solid #4987bd;outline-offset:-3px}
+.access a{color:white;text-underline-offset:4px;display:inline-block;margin-top:1.5rem}
+.access [role=status]:not(:empty){margin-top:1rem;color:#d2ef7b}
