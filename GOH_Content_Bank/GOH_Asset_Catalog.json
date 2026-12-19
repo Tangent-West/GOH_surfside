@@ -1290,17 +1290,17 @@
     "duplicate_of": "",
     "category": "GOH campaign films",
     "description": "Supplied GOH campaign film",
-    "context_note": "Use existing campaign narrative and soundtrack; include the small NHA credit on advocacy versions",
+    "context_note": "Use existing campaign narrative and soundtrack; include the small NHA credit on advocacy versions. Playback uses the matching America 250 vertical MP4 from GOH-036.",
     "planned_uses": "",
     "planned_use_count": 0,
     "last_published": "",
     "status": "Available",
     "variant_of": "GOH-036",
     "variant_note": "Lower resolution vertical master",
-    "library_file_id": "libfile_ebb020b4c8948191abe69caffba29fe3",
-    "original_link": "https://chatgpt.com/api/library/files/libfile_ebb020b4c8948191abe69caffba29fe3/download",
+    "library_file_id": "",
+    "original_link": "",
     "working_selection": false,
-    "local_asset": "https://chatgpt.com/api/library/files/libfile_ebb020b4c8948191abe69caffba29fe3/download",
+    "local_asset": "",
     "content_types": [
       "Campaign & brand"
     ],
@@ -1310,16 +1310,18 @@
     "search_tags": [
       "Campaign & brand",
       "Campaign clip / graphic"
-    ]
+    ],
+    "open_asset": "Browser/GOH-036.mp4",
+    "conversion_note": "Playback uses the matching America 250 vertical MP4 from GOH-036."
   },
   {
     "id": "GOH-036",
     "original": "AMERICA 250 9x16.mp4",
-    "bytes": 91278937,
+    "bytes": 4111999,
     "type": "video",
-    "sha256": "a4aa700b026055469b7ec6dccc5fc0196a21202b97815f0938ef087fbd6efd0c",
-    "width": 1080,
-    "height": 1920,
+    "sha256": "f818c5e592e8a87a6cad49e544903895957abe48f02536cbccc44323b62a1076",
+    "width": 0,
+    "height": 31637661,
     "duration": 47.005292,
     "audio": true,
     "codec": "h264",
@@ -1335,10 +1337,10 @@
     "status": "Available",
     "variant_of": "",
     "variant_note": "",
-    "library_file_id": "libfile_b24206a4a47881918c90be2580af19a1",
-    "original_link": "https://chatgpt.com/api/library/files/libfile_b24206a4a47881918c90be2580af19a1/download",
+    "library_file_id": "",
+    "original_link": "",
     "working_selection": false,
-    "local_asset": "https://chatgpt.com/api/library/files/libfile_b24206a4a47881918c90be2580af19a1/download",
+    "local_asset": "Browser/GOH-036.mp4",
     "content_types": [
       "Campaign & brand"
     ],
@@ -1347,17 +1349,24 @@
     ],
     "search_tags": [
       "Campaign & brand",
-      "Campaign clip / graphic"
-    ]
+      "Campaign clip / graphic",
+      "America 250"
+    ],
+    "source_sha256": "a4aa700b026055469b7ec6dccc5fc0196a21202b97815f0938ef087fbd6efd0c",
+    "source_bytes": 91278937,
+    "open_asset": "Browser/GOH-036.mp4",
+    "source_organization": "The Goodness of Hemp",
+    "original_storage": "Full-resolution source retained in the The Goodness of Hemp archive.",
+    "conversion_note": "Full-length H.264 MP4 viewing copy."
   },
   {
     "id": "GOH-037",
     "original": "AMERICA 250 R2.mp4",
-    "bytes": 91821014,
+    "bytes": 4072839,
     "type": "video",
-    "sha256": "c977463a75b8bc7c9ba221cde13e6508ec677765719ce5a2ff7096326fa7cf77",
-    "width": 1920,
-    "height": 1080,
+    "sha256": "fedb0c548045f01f17a129411a07c42f326d33cf3b0d5a86abe36e62bfa6ab42",
+    "width": 0,
+    "height": 31637661,
     "duration": 47.005292,
     "audio": true,
     "codec": "h264",
@@ -1373,10 +1382,10 @@
     "status": "Available",
     "variant_of": "GOH-036",
     "variant_note": "Landscape format variant",
-    "library_file_id": "libfile_e9352262c678819187478c445b92754d",
-    "original_link": "https://chatgpt.com/api/library/files/libfile_e9352262c678819187478c445b92754d/download",
+    "library_file_id": "",
+    "original_link": "",
     "working_selection": false,
-    "local_asset": "https://chatgpt.com/api/library/files/libfile_e9352262c678819187478c445b92754d/download",
+    "local_asset": "Browser/GOH-037.mp4",
     "content_types": [
       "Campaign & brand"
     ],
@@ -1385,8 +1394,15 @@
     ],
     "search_tags": [
       "Campaign & brand",
-      "Campaign clip / graphic"
-    ]
+      "Campaign clip / graphic",
+      "America 250"
+    ],
+    "source_sha256": "c977463a75b8bc7c9ba221cde13e6508ec677765719ce5a2ff7096326fa7cf77",
+    "source_bytes": 91821014,
+    "open_asset": "Browser/GOH-037.mp4",
+    "source_organization": "The Goodness of Hemp",
+    "original_storage": "Full-resolution source retained in the The Goodness of Hemp archive.",
+    "conversion_note": "Full-length H.264 MP4 viewing copy."
   },
   {
     "id": "GOH-038",
@@ -5122,11 +5138,11 @@
   {
     "id": "GOH-134",
     "original": "FREEDOM 9x16.mp4",
-    "bytes": 29093557,
+    "bytes": 1228826,
     "type": "video",
-    "sha256": "c85c13db79e89b7fe2bf8ccd9e78e167c9cbb5febf5c226387911d173e124778",
-    "width": 1080,
-    "height": 1920,
+    "sha256": "93422d8e2183de9368c919ad9bf165f1dfe8e7743a6edc12a558185efeea169d",
+    "width": 0,
+    "height": 31637661,
     "duration": 14.889875,
     "audio": true,
     "codec": "h264",
@@ -5142,10 +5158,10 @@
     "status": "Available",
     "variant_of": "",
     "variant_note": "",
-    "library_file_id": "libfile_616e8f7f262c8191a7b46edb500d9802",
-    "original_link": "https://chatgpt.com/api/library/files/libfile_616e8f7f262c8191a7b46edb500d9802/download",
+    "library_file_id": "",
+    "original_link": "",
     "working_selection": true,
-    "local_asset": "https://chatgpt.com/api/library/files/libfile_616e8f7f262c8191a7b46edb500d9802/download",
+    "local_asset": "Browser/GOH-134.mp4",
     "content_types": [
       "Campaign & brand"
     ],
@@ -5155,8 +5171,15 @@
     "search_tags": [
       "Campaign & brand",
       "Campaign clip / graphic",
-      "original four-week plan"
-    ]
+      "original four-week plan",
+      "America 250"
+    ],
+    "source_sha256": "c85c13db79e89b7fe2bf8ccd9e78e167c9cbb5febf5c226387911d173e124778",
+    "source_bytes": 29093557,
+    "open_asset": "Browser/GOH-134.mp4",
+    "source_organization": "The Goodness of Hemp",
+    "original_storage": "Full-resolution source retained in the The Goodness of Hemp archive.",
+    "conversion_note": "Full-length H.264 MP4 viewing copy."
   },
   {
     "id": "GOH-135",
@@ -6840,11 +6863,11 @@
   {
     "id": "GOH-178",
     "original": "INNOVATION 9x16.mp4",
-    "bytes": 38556503,
+    "bytes": 1746153,
     "type": "video",
-    "sha256": "816889cc8123a0e0be605eba53e29f1db3ebfc2af1e6d3ba20e64feb7096f8f9",
-    "width": 1080,
-    "height": 1920,
+    "sha256": "af6553543c8bcb8743a92a28f68ddd99eed65b922b193192decf0fe102e21d29",
+    "width": 0,
+    "height": 31637661,
     "duration": 19.561208,
     "audio": true,
     "codec": "h264",
@@ -6860,10 +6883,10 @@
     "status": "Available",
     "variant_of": "",
     "variant_note": "",
-    "library_file_id": "libfile_fc901b235a1481919ed15383af27d375",
-    "original_link": "https://chatgpt.com/api/library/files/libfile_fc901b235a1481919ed15383af27d375/download",
+    "library_file_id": "",
+    "original_link": "",
     "working_selection": true,
-    "local_asset": "https://chatgpt.com/api/library/files/libfile_fc901b235a1481919ed15383af27d375/download",
+    "local_asset": "Browser/GOH-178.mp4",
     "content_types": [
       "Campaign & brand"
     ],
@@ -6873,8 +6896,15 @@
     "search_tags": [
       "Campaign & brand",
       "Campaign clip / graphic",
-      "original four-week plan"
-    ]
+      "original four-week plan",
+      "America 250"
+    ],
+    "source_sha256": "816889cc8123a0e0be605eba53e29f1db3ebfc2af1e6d3ba20e64feb7096f8f9",
+    "source_bytes": 38556503,
+    "open_asset": "Browser/GOH-178.mp4",
+    "source_organization": "The Goodness of Hemp",
+    "original_storage": "Full-resolution source retained in the The Goodness of Hemp archive.",
+    "conversion_note": "Full-length H.264 MP4 viewing copy."
   },
   {
     "id": "GOH-179",
@@ -9128,11 +9158,11 @@
   {
     "id": "GOH-237",
     "original": "OPPORTUNITY 9x16.mp4",
-    "bytes": 46146001,
+    "bytes": 1952418,
     "type": "video",
-    "sha256": "0f072f713da0ffa287c4633bc997bf5072ba38f8a4310f39760152d124793a74",
-    "width": 1080,
-    "height": 1920,
+    "sha256": "a8a674caccb580ceaa786d7a4fb91b4583d46b7ffe4773b94840d778fe3f835a",
+    "width": 0,
+    "height": 31637661,
     "duration": 22.731042,
     "audio": true,
     "codec": "h264",
@@ -9148,10 +9178,10 @@
     "status": "Available",
     "variant_of": "",
     "variant_note": "",
-    "library_file_id": "libfile_0638892925748191b46249539ec9a964",
-    "original_link": "https://chatgpt.com/api/library/files/libfile_0638892925748191b46249539ec9a964/download",
+    "library_file_id": "",
+    "original_link": "",
     "working_selection": true,
-    "local_asset": "https://chatgpt.com/api/library/files/libfile_0638892925748191b46249539ec9a964/download",
+    "local_asset": "Browser/GOH-237.mp4",
     "content_types": [
       "Campaign & brand"
     ],
@@ -9161,8 +9191,15 @@
     "search_tags": [
       "Campaign & brand",
       "Campaign clip / graphic",
-      "original four-week plan"
-    ]
+      "original four-week plan",
+      "America 250"
+    ],
+    "source_sha256": "0f072f713da0ffa287c4633bc997bf5072ba38f8a4310f39760152d124793a74",
+    "source_bytes": 46146001,
+    "open_asset": "Browser/GOH-237.mp4",
+    "source_organization": "The Goodness of Hemp",
+    "original_storage": "Full-resolution source retained in the The Goodness of Hemp archive.",
+    "conversion_note": "Full-length H.264 MP4 viewing copy."
   },
   {
     "id": "GOH-238",
@@ -11384,17 +11421,17 @@
     "duplicate_of": "",
     "category": "GOH campaign films",
     "description": "Supplied GOH campaign film",
-    "context_note": "Use existing campaign narrative and soundtrack; include the small NHA credit on advocacy versions",
+    "context_note": "Use existing campaign narrative and soundtrack; include the small NHA credit on advocacy versions. Playback uses the America 250 vertical cut from GOH-036. This fallback does not include the burned-in captions from the original MOV.",
     "planned_uses": "W4-04 video",
     "planned_use_count": 1,
     "last_published": "",
     "status": "Available",
     "variant_of": "GOH-036",
     "variant_note": "Vertical version with burned captions",
-    "library_file_id": "libfile_2712b6e1b39081919a3eff0339dfde96",
-    "original_link": "https://chatgpt.com/api/library/files/libfile_2712b6e1b39081919a3eff0339dfde96/download",
+    "library_file_id": "",
+    "original_link": "",
     "working_selection": true,
-    "local_asset": "https://chatgpt.com/api/library/files/libfile_2712b6e1b39081919a3eff0339dfde96/download",
+    "local_asset": "",
     "content_types": [
       "Campaign & brand"
     ],
@@ -11405,7 +11442,9 @@
       "Campaign & brand",
       "Campaign clip / graphic",
       "original four-week plan"
-    ]
+    ],
+    "open_asset": "Browser/GOH-036.mp4",
+    "conversion_note": "Playback uses the America 250 vertical cut from GOH-036. This fallback does not include the burned-in captions from the original MOV."
   },
   {
     "id": "GOH-296",

@@ -10,7 +10,7 @@ Use the gallery link above, or download this repository, extract it, and open GO
 
 For team feedback, open a GitHub issue in this repository and include the asset ID (for example GOH-001), your proposed use, and your requested change or selection decision. Feedback is recorded in GitHub issues; the gallery itself does not save shared review decisions.
 
-Photographs and thumbnails are included locally. Seven campaign videos still link to ChatGPT Library and may require the source account’s access. Duplicate records point to a preferred image. Reference-only images and duplicates are hidden from the default view.
+Photographs and thumbnails are included locally. Duplicate records point to a preferred image. Reference-only images and duplicates are hidden from the default view.
 
 ## Add images later
 
@@ -50,3 +50,5 @@ GitHub Pages has a 1 GB site limit; regular Git files must stay below 100 MiB. R
 After staging changes, run `python3 GOH_Content_Bank/tools/check_publish_size.py` before pushing. It checks all tracked files against the Git limit and conservatively totals the publishing source.
 
 The four Bish Enterprises videos (GOH-072, GOH-089, GOH-090 and GOH-128) play from the gallery’s own MP4 files. Search `Bish` or `FiberCut`. Full-resolution originals remain in the supplied Bish archive.
+
+The seven campaign listings use five hosted MP4s from the America 250 archive. GOH-035 uses the matching GOH-036 video. GOH-295 uses GOH-036 as a viewing fallback because the captioned MOV was unavailable. The listing identifies this difference.
