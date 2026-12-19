@@ -2709,11 +2709,11 @@
   {
     "id": "GOH-072",
     "original": "Chopping 2.mp4",
-    "bytes": 54149834,
+    "bytes": 1655345,
     "type": "video",
-    "sha256": "9d51cd95345809913b193943cfcab29fe1ecfcaf4daf1bd8d50d2bdf8a713a3f",
-    "width": 1920,
-    "height": 1080,
+    "sha256": "66fd78b5d411d3a27094116f293e8454d97a7b2a6f62211e13240fc8bba2c76f",
+    "width": 960,
+    "height": 540,
     "duration": 20.6,
     "audio": true,
     "codec": "h264",
@@ -2729,10 +2729,10 @@
     "status": "Available",
     "variant_of": "",
     "variant_note": "",
-    "library_file_id": "libfile_ee5ab734262081918604d5b0cc087b69",
-    "original_link": "https://chatgpt.com/api/library/files/libfile_ee5ab734262081918604d5b0cc087b69/download",
+    "library_file_id": "",
+    "original_link": "",
     "working_selection": true,
-    "local_asset": "https://chatgpt.com/api/library/files/libfile_ee5ab734262081918604d5b0cc087b69/download",
+    "local_asset": "Browser/GOH-072.mp4",
     "content_types": [
       "Agriculture & farming"
     ],
@@ -2744,8 +2744,17 @@
       "Agriculture & farming",
       "Harvest",
       "Farm equipment",
-      "original four-week plan"
-    ]
+      "original four-week plan",
+      "Bish Enterprises",
+      "FiberCut",
+      "IND HEMP"
+    ],
+    "source_sha256": "9d51cd95345809913b193943cfcab29fe1ecfcaf4daf1bd8d50d2bdf8a713a3f",
+    "source_bytes": 54149834,
+    "open_asset": "Browser/GOH-072.mp4",
+    "source_organization": "Bish Enterprises",
+    "original_storage": "Full-resolution source retained in the Bish Enterprises archive.",
+    "conversion_note": "Full-length 960 × 540 H.264 MP4 viewing copy."
   },
   {
     "id": "GOH-073",
@@ -3352,11 +3361,11 @@
   {
     "id": "GOH-089",
     "original": "DJI_0912.MP4",
-    "bytes": 153238276,
+    "bytes": 2788107,
     "type": "video",
-    "sha256": "c1fe3f728ae889d562cab8aaba1ed04eebbe3d1b873bee49371ab22e8ede40b8",
-    "width": 1920,
-    "height": 1080,
+    "sha256": "179993dd5f3d04ae7ce08cb0ea1fe86606fa85248980cc686803d8db11a02c91",
+    "width": 960,
+    "height": 540,
     "duration": 35.001633,
     "audio": false,
     "codec": "h264",
@@ -3372,10 +3381,10 @@
     "status": "Available",
     "variant_of": "",
     "variant_note": "",
-    "library_file_id": "libfile_b11299542e9c8191bb060dfb0a6ff89a",
-    "original_link": "https://chatgpt.com/api/library/files/libfile_b11299542e9c8191bb060dfb0a6ff89a/download",
+    "library_file_id": "",
+    "original_link": "",
     "working_selection": true,
-    "local_asset": "https://chatgpt.com/api/library/files/libfile_b11299542e9c8191bb060dfb0a6ff89a/download",
+    "local_asset": "Browser/GOH-089.mp4",
     "content_types": [
       "Agriculture & farming"
     ],
@@ -3386,17 +3395,26 @@
     "search_tags": [
       "Agriculture & farming",
       "Harvest",
-      "Farm equipment"
-    ]
+      "Farm equipment",
+      "Bish Enterprises",
+      "FiberCut",
+      "IND HEMP"
+    ],
+    "source_sha256": "c1fe3f728ae889d562cab8aaba1ed04eebbe3d1b873bee49371ab22e8ede40b8",
+    "source_bytes": 153238276,
+    "open_asset": "Browser/GOH-089.mp4",
+    "source_organization": "Bish Enterprises",
+    "original_storage": "Full-resolution source retained in the Bish Enterprises archive.",
+    "conversion_note": "Full-length 960 × 540 H.264 MP4 viewing copy."
   },
   {
     "id": "GOH-090",
     "original": "DJI_0913.MP4",
-    "bytes": 323780688,
+    "bytes": 5767357,
     "type": "video",
-    "sha256": "c87fba59314d0f4af54c503cb7ca8424a1d28d7178cca40180b0929b0623ce55",
-    "width": 1920,
-    "height": 1080,
+    "sha256": "2f60899332cef76e425f275cdf98f4024ffe478ace4e56f808cca502ecced5fd",
+    "width": 960,
+    "height": 540,
     "duration": 74.007267,
     "audio": false,
     "codec": "h264",
@@ -3412,10 +3430,10 @@
     "status": "Available",
     "variant_of": "",
     "variant_note": "",
-    "library_file_id": "libfile_b6d27b5d62848191a3e7150834fa654f",
-    "original_link": "https://chatgpt.com/api/library/files/libfile_b6d27b5d62848191a3e7150834fa654f/download",
+    "library_file_id": "",
+    "original_link": "",
     "working_selection": true,
-    "local_asset": "https://chatgpt.com/api/library/files/libfile_b6d27b5d62848191a3e7150834fa654f/download",
+    "local_asset": "Browser/GOH-090.mp4",
     "content_types": [
       "Agriculture & farming"
     ],
@@ -3426,8 +3444,17 @@
     "search_tags": [
       "Agriculture & farming",
       "Harvest",
-      "Farm equipment"
-    ]
+      "Farm equipment",
+      "Bish Enterprises",
+      "FiberCut",
+      "IND HEMP"
+    ],
+    "source_sha256": "c87fba59314d0f4af54c503cb7ca8424a1d28d7178cca40180b0929b0623ce55",
+    "source_bytes": 323780688,
+    "open_asset": "Browser/GOH-090.mp4",
+    "source_organization": "Bish Enterprises",
+    "original_storage": "Full-resolution source retained in the Bish Enterprises archive.",
+    "conversion_note": "Full-length 960 × 540 H.264 MP4 viewing copy."
   },
   {
     "id": "GOH-091",
@@ -4846,11 +4873,11 @@
   {
     "id": "GOH-128",
     "original": "FiberCut 410 Montana.mp4",
-    "bytes": 147105159,
+    "bytes": 6288507,
     "type": "video",
-    "sha256": "c7684b486075f4d8259f804ac1ae24884edd29f0abd453293f90c51d0308ce30",
-    "width": 1920,
-    "height": 1080,
+    "sha256": "7d282076fe4e65ecaab2a38484f4c863264eb2537f1d4d5fe84cf8ddabfabe2a",
+    "width": 960,
+    "height": 540,
     "duration": 79.253,
     "audio": true,
     "codec": "h264",
@@ -4866,10 +4893,10 @@
     "status": "Available",
     "variant_of": "",
     "variant_note": "",
-    "library_file_id": "libfile_ac40dad7e098819194897003322995c3",
-    "original_link": "https://chatgpt.com/api/library/files/libfile_ac40dad7e098819194897003322995c3/download",
+    "library_file_id": "",
+    "original_link": "",
     "working_selection": true,
-    "local_asset": "https://chatgpt.com/api/library/files/libfile_ac40dad7e098819194897003322995c3/download",
+    "local_asset": "Browser/GOH-128.mp4",
     "content_types": [
       "Fiber",
       "Agriculture & farming"
@@ -4883,8 +4910,17 @@
       "Agriculture & farming",
       "Harvest",
       "Farm equipment",
-      "original four-week plan"
-    ]
+      "original four-week plan",
+      "Bish Enterprises",
+      "FiberCut",
+      "IND HEMP"
+    ],
+    "source_sha256": "c7684b486075f4d8259f804ac1ae24884edd29f0abd453293f90c51d0308ce30",
+    "source_bytes": 147105159,
+    "open_asset": "Browser/GOH-128.mp4",
+    "source_organization": "Bish Enterprises",
+    "original_storage": "Full-resolution source retained in the Bish Enterprises archive.",
+    "conversion_note": "Full-length 960 × 540 H.264 MP4 viewing copy."
   },
   {
     "id": "GOH-129",

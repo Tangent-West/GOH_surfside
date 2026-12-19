@@ -10,7 +10,7 @@ Use the gallery link above, or download this repository, extract it, and open GO
 
 For team feedback, open a GitHub issue in this repository and include the asset ID (for example GOH-001), your proposed use, and your requested change or selection decision. Feedback is recorded in GitHub issues; the gallery itself does not save shared review decisions.
 
-Photographs and thumbnails are included locally. The 11 video records link to their original ChatGPT Library sources and may require the source account's access; video files were not included in the ZIP. Duplicate records point to a preferred image. Reference-only images and duplicates are hidden from the default view.
+Photographs and thumbnails are included locally. Seven campaign videos still link to ChatGPT Library and may require the source account’s access. Duplicate records point to a preferred image. Reference-only images and duplicates are hidden from the default view.
 
 ## Add images later
 
@@ -47,4 +47,6 @@ Seven existing browser videos were also recompressed to reduce the total site si
 
 GitHub Pages has a 1 GB site limit; regular Git files must stay below 100 MiB. Root `_config.yml` excludes `GOH_Content_Bank/Originals`, `imports` and `tools` from the Pages artifact. The gallery serves original downloads from the public GitHub repository through raw.githubusercontent.com when running on github.io; local browsing uses local original paths. Keep `.nojekyll` absent so Pages honors these exclusions. Browser copies and thumbnails remain on Pages.
 
-After staging changes, run `python3 GOH_Content_Bank/tools/check_publish_size.py` before pushing. It checks all tracked files against the Git limit and conservatively totals the publishing source. The 11 older ChatGPT Library video links remain external; compression does not repair their account-access requirements.
+After staging changes, run `python3 GOH_Content_Bank/tools/check_publish_size.py` before pushing. It checks all tracked files against the Git limit and conservatively totals the publishing source.
+
+The four Bish Enterprises videos (GOH-072, GOH-089, GOH-090 and GOH-128) play from the gallery’s own MP4 files. Search `Bish` or `FiberCut`. Full-resolution originals remain in the supplied Bish archive.
